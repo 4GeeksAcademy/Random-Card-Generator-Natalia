@@ -1,5 +1,175 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: url('assets/img/casinobackground.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: white;
+}
 
-body{
-    background: white;
+.background {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+
+
+.button-container {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+
+.my-button {
+  padding: 40px 80px;
+  font-size: 25px;
+  background-color: rgba(17, 79, 34, 0.8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 150px;
+
+}
+
+.my-button:hover {
+  background-color: rgba(242, 235, 235, 0.866);
+  color: black;
+}
+
+#cardContainer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 70px;
+}
+
+
+.game-area {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.deck {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 50px;
+  margin-left: 55px;
+}
+
+.deck-card {
+  width: 70px;
+  height: 100px;
+  background-color: #333;
+  border-radius: 10px;
+  border: 2px solid #222;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+.deck-card:nth-child(1) {
+  transform: rotate(10deg);
+}
+
+.deck-card:nth-child(2) {
+  transform: rotate(-10deg);
+}
+
+.deck-card:nth-child(3) {
+  transform: rotate(5deg);
+}
+
+.deck-card:nth-child(4) {
+  transform: rotate(-5deg);
+}
+
+.deck-card:hover {
+  transform: scale(1.1) rotate(0deg);
+}
+
+.card {
+  position: absolute;
+  left: 200px;
+  top: 240px;
+  width: 300px;
+  height: 450px;
+  border-radius: 10px;
+  background-color: white;
+  border: 3px solid #333;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  font-size: 3rem;
+  color: red;
+  user-select: none;
+  cursor: default;
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+.corner {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.top-left {
+  top: 10px;
+  left: 10px;
+}
+
+.bottom-right {
+  bottom: 10px;
+  right: 10px;
+  transform: rotate(180deg);
+}
+
+.value {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.suit {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 8rem;
+  opacity: 0.2;
+}
+
+.red {
+  color: red;
+}
+
+.hidden {
+  display: none;
 }
