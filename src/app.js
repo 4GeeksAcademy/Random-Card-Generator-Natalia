@@ -18,6 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
     startButton.style.display = "none";
     cardContainer.classList.remove("hidden");
     prepareDeck();
+    setInterval(()=> {
+      if(deck.length > 0){
+        const card = drawCard();
+        showCard(card);
+      }
+    }, 10000);
     renderDeckBacks();
     drawnCardDiv.classList.add("hidden");
   });
